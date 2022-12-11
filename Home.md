@@ -4,6 +4,8 @@
 ## languages known:kannada,english,hindi
 ## address:shivayogi nagar bijapur road athani-591304
 ## cell no:8296071981
+## father name :basavaraj ittangi
+## mother name :vidya ittangi
 ## email id:smitaittangi24@gmail.com
 ## gender:female
 ## nationality:indian
